@@ -77,7 +77,7 @@ See [TEMPLATE_GUIDE.md](TEMPLATE_GUIDE.md) for detailed instructions.
 
 ```hcl
 module "web_acl" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-wafv2-web-acl-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-wafv2-web-acl-aws.git?ref=v1.1.2"
 
   # tf-label naming context
   namespace = "eg"
@@ -93,7 +93,7 @@ module "web_acl" {
 
 ```hcl
 module "web_acl" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-wafv2-web-acl-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-wafv2-web-acl-aws.git?ref=v1.1.2"
 
   namespace = "eg"
   stage     = "prod"
